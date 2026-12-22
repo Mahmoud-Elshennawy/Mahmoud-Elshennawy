@@ -48,6 +48,15 @@ A service platform, an app and a website together, that connects craftsmen and t
 **ToolShell SharePoint Case Study** — Network security coursework · December 2026  
 A 9-page written case study of the July 2025 ToolShell SharePoint attack, produced for my network security coursework.
 
+**Robot Path Planning with A\*** — Python · tkinter · heapq  
+A grid environment with editable obstacles, a Manhattan heuristic and animated pathfinding.
+
+**IoT Classroom Node** — ESP32 · MicroPython · MQTT  
+Publishes temperature and humidity as JSON telemetry and subscribes to control commands.
+
+**Object Counting with YOLO** — Python · OpenCV  
+A computer vision script that counts objects with a YOLO model.
+
 ## Skills
 
 **Security** — penetration testing fundamentals, network security, vulnerability assessment, ethical hacking
