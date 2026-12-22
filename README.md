@@ -40,8 +40,30 @@ Currently finishing my degree and building ZABATHA, a platform connecting custom
 | Python Programming Basics | MaharaTech | Jun 2026 | — |
 | Red Hat System Administration I | MaharaTech | Jun 2026 | — |
 
-## Links
+## Work
 
+**ZABATHA — Service Marketplace** — Graduation project, student team · in progress
+A service platform, an app and a website together, that connects craftsmen and tradespeople with the customers who need them, so a customer can find an available craftsman instead of asking around. I wrote the SDLC analysis and design report for it: requirements, use cases, sequence and class diagrams, architecture and UI design. Still under construction.
+
+**ToolShell SharePoint Case Study** — Network security coursework · December 2026
+A 9-page written case study of the July 2025 ToolShell SharePoint attack, produced for my network security coursework.
+
+## Skills
+
+**Security** — penetration testing fundamentals, network security, vulnerability assessment, ethical hacking
+
+**Tools** — Wireshark, Nmap, Snort, Splunk, CyberChef, SIEM
+
+**Systems and networking** — Linux (Red Hat System Administration I), TCP/IP, computer network fundamentals
+
+**Cloud** — cloud computing (HCIA-Cloud Computing V5.5)
+
+**Programming** — Python
+
+## Contact
+
+- Email: [modeelshennawy23@gmail.com](mailto:modeelshennawy23@gmail.com)
+- LinkedIn: [mahmoud-elshennawy](https://www.linkedin.com/in/mahmoud-elshennawy-7287b031b)
 - Portfolio: [mahmoud-elshennawy.github.io](https://mahmoud-elshennawy.github.io/)
 - TryHackMe: [Mahmoudelshennwy](https://tryhackme.com/p/Mahmoudelshennwy)
-- LinkedIn: [mahmoud-elshennawy](https://www.linkedin.com/in/mahmoud-elshennawy-7287b031b)
+- Based in Tanta, Egypt
