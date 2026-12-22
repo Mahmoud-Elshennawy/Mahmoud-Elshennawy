@@ -12,7 +12,7 @@ Currently finishing my degree and building ZABATHA, a platform connecting custom
 
 ## Education
 
-**BSc Computers and Information, Information Technology** — Tanta University
+**BSc Computers and Information, Information Technology** — Tanta University  
 2023 – 2027 (expected)
 
 ## Training
@@ -42,10 +42,10 @@ Currently finishing my degree and building ZABATHA, a platform connecting custom
 
 ## Work
 
-**ZABATHA — Service Marketplace** — Graduation project, student team · in progress
+**ZABATHA — Service Marketplace** — Graduation project, student team · in progress  
 A service platform, an app and a website together, that connects craftsmen and tradespeople with the customers who need them, so a customer can find an available craftsman instead of asking around. I wrote the SDLC analysis and design report for it: requirements, use cases, sequence and class diagrams, architecture and UI design. Still under construction.
 
-**ToolShell SharePoint Case Study** — Network security coursework · December 2026
+**ToolShell SharePoint Case Study** — Network security coursework · December 2026  
 A 9-page written case study of the July 2025 ToolShell SharePoint attack, produced for my network security coursework.
 
 ## Skills
