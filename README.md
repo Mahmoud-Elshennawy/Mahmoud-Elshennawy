@@ -23,6 +23,8 @@ Currently finishing my degree and building ZABATHA, a platform connecting custom
 
 **HCIA-Cloud Computing V5.5** — Huawei ICT Academy · September 2026 · taken through the Ministry of Youth YTA Cloud 2026 bootcamp
 
+**Cybersecurity** — Tanta University, Computers and Information Systems Consulting Center · 27 July to 11 September 2026 · 40 training hours · certificate no. 0172244
+
 **MaharaTech courses** — MaharaTech (maharatech.gov.eg) · May – June 2026 · Computer Network Fundamentals, Implementation of Computer Network Fundamentals, Introduction to Network Security, Ethical Hacking, Python Programming Basics, Red Hat System Administration I, Cybersecurity for Beginners
 
 ## Certifications
@@ -30,6 +32,7 @@ Currently finishing my degree and building ZABATHA, a platform connecting custom
 | Certification | Issuer | Date | Certificate no. |
 | --- | --- | --- | --- |
 | HCIA-Cloud Computing V5.5 | Huawei ICT Academy | Sep 2026 | 20260928000969 |
+| Cybersecurity (40 hours) | Tanta University, Computers and Information Systems Consulting Center | Sep 2026 | 0172244 |
 | Cyber Security Diploma (150 hours) | Instant Software Solutions | Jan 2024 | — |
 | Penetration Tester Training (1 month) | Instant Software Solutions | Jan 2025 | — |
 | Cybersecurity for Beginners | MaharaTech | Jun 2026 | — |
